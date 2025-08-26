@@ -1,0 +1,105 @@
+body {
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: gray;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo nav a {
+    margin-left: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    margin-top: 60px;
+    display: flex;
+    padding: 10px;
+}
+
+.voltar-topo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: lightblue;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 4px;
+    z-index: 999;
+}
+
+.lateral {
+    position: sticky;
+    top: 70px;
+    background: lightgray;
+    padding: 10px;
+    margin-right: 20px;
+    height: 120px;
+}
+
+
+.conteudo {
+    flex: 1;
+    background: #f2f2f2;
+    padding: 15px;
+    position: relative;
+    min-height: 400px;
+}
+
+.modal {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    background: white;
+    border: 1px solid black;
+    padding: 15px;
+    display: none;
+    width: 200px;
+}
+
+.modal:target {
+    display: block;
+}
+
+.caixa {
+    position: sticky;
+    top: 120px;
+    width: 150px;
+    height: 150px;
+    padding: 0px;
+    border: 10px solid rgb(80, 75, 75);
+    margin: 0 auto;
+}
+
+.table {
+    border: 1px solid rgb(255, 0, 0);
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.aside {
+    text-align: center;
+
+}
+
+p1 {
+    color: rgb(255, 0, 0);
+    font-family: Arial;
+}
+
+h8 {
+    font-size: xx-large;
+    color: red;
+    text-align: center;
+}
